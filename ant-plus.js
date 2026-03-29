@@ -10,6 +10,7 @@ const MO = require('./build/muscle-oxygen-sensors');
 const E = require('./build/environment-sensors');
 
 module.exports = {
+	Messages: Ant.Messages,
 	GarminStick2: Ant.GarminStick2,
 	GarminStick3: Ant.GarminStick3,
 	HeartRateSensor: HRS.HeartRateSensor,
